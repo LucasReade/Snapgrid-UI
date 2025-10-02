@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gigadash</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="mainOuter">
+        <nav>
+            <button class="navBtn" draggable="true" data-tip="Reports"/>
+            <button class="navBtn" draggable="true" data-tip="Configurations"/>
+            <button class="navBtn" draggable="true" data-tip="Cache"/>
+            <button class="navBtn" draggable="true" data-tip="Data"/>
+        </nav>
+        <main>
+            <div id="windowSnapGrid">
+                <div data-location="TopLeft"></div>
+                <div data-location="TopCenter"></div>
+                <div data-location="TopRight"></div>
+                <div data-location="CenterLeft"></div>
+                <div data-location="CenterCenter"></div>
+                <div data-location="CenterRight"></div>
+                <div data-location="BottomLeft"></div>
+                <div data-location="BottomCenter"></div>
+                <div data-location="BottomRight"></div>
+            </div>
+            <div id="windowSnapHighlights">
+                <div></div>
+            </div>
+            <div id="windowContainer">
+
+            </div>
+        </main>
+    </div>
+
+    <template>
+        <div class="window" id="window_0">
+            <div class="windowHeader">
+                <span>Template Window</span>
+                <div class="envSwitch">
+                    <label>
+                        <input type="radio" name="env" value="dev" checked/>
+                        <span>DEV</span>
+                    </label>
+                    <label>
+                        <input type="radio" name="env" value="live"/>
+                        <span>LIVE</span>
+                    </label>
+                </div>
+                <button class="closeBtn"></button>
+            </div>
+            <div class="windowContent">
+
+            </div>
+        </div>
+    </template>
+
+    <script src="main.js"></script>
+</body>
+</html>
